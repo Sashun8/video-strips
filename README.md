@@ -2,9 +2,13 @@
 
 Video Strips turns a local video into timed contact sheets and measures how far picture changes fall from nearby sound hits.
 
+![Timed sheet from the demo: a one-frame flash flagged at 1.00 s, with the tone marked just after it](examples/demo-sheet.jpg)
+
+This is the demo below. The red frame is a single white flash, and the mark under it is a tone that lands 0.1 s late.
+
 ## Install
 
-Use Python 3.12 and FFmpeg with ffprobe and libx264 on your PATH. From this folder run
+Use Python 3.10+ and FFmpeg with ffprobe and libx264 on your PATH. From this folder run
 
 ```sh
 python3 -m venv .venv
